@@ -1,0 +1,132 @@
+/* src/components/BuzzList.css */
+/* バズツイートカードのスタイル - モダンでプレミアムなデザイン */
+
+.buzz-container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    padding: 2rem;
+}
+
+.buzz-title {
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 2rem;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.buzz-list {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.buzz-card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 1.25rem;
+    color: #fff;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.buzz-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.buzz-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.75rem;
+}
+
+.buzz-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 0.75rem;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.buzz-username {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #e0e7ff;
+}
+
+.buzz-text {
+    margin: 0.75rem 0 1rem;
+    line-height: 1.6;
+    font-size: 0.95rem;
+    color: #f1f5f9;
+    overflow-wrap: break-word;
+}
+
+.buzz-meta {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 0.85rem;
+    color: #94a3b8;
+}
+
+.buzz-likes {
+    color: #f472b6;
+    font-weight: 600;
+}
+
+.buzz-retweets {
+    color: #34d399;
+    font-weight: 600;
+}
+
+.buzz-link {
+    margin-left: auto;
+    color: #60a5fa;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.buzz-link:hover {
+    color: #93c5fd;
+    text-decoration: underline;
+}
+
+/* ローディング・エラー・空状態 */
+.buzz-loading,
+.buzz-error,
+.buzz-empty {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    color: #94a3b8;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+}
+
+.buzz-error {
+    color: #f87171;
+}
+
+/* レスポンシブ対応 */
+@media (max-width: 640px) {
+    .buzz-container {
+        padding: 1rem;
+    }
+
+    .buzz-title {
+        font-size: 1.4rem;
+    }
+
+    .buzz-list {
+        grid-template-columns: 1fr;
+    }
+}
